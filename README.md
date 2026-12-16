@@ -1,4 +1,4 @@
-# Wireless-breathing-monitor
+
 # Wireless Breathing Monitor (Version 2)
 
 An Object-Oriented Python hardware project that monitors real-time breathing patterns using a wearable chest strap and sends wireless pause alerts to a desk-mounted display station. Built for Honors Python II.
